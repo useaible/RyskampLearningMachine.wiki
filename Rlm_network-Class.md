@@ -1,4 +1,4 @@
-## class rlm_network ##
+## class RlmNetwork ##
 
 - Controls Network Creation and RLM objects training state.
 
