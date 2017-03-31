@@ -13,7 +13,7 @@ It should go through the install process.
 
 ![](http://i.imgur.com/Cz52U37.png)
  
-For errors, check section **Common Errors**.
+For errors, check section [Common Errors](https://github.com/useaible/RyskampLearningMachine/wiki/Common-Errors).
 
 ## Python Environments ##
 If there are no available options under Python Environments and it’s already installed, you might need to refresh it.
