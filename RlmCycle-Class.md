@@ -1,4 +1,4 @@
-## class RlmCycles ##
+## class RlmCycle ##
 - handles processing of training data
 
 # Methods and Properties #
