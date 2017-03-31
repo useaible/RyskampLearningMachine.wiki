@@ -14,7 +14,7 @@ It should check if you want to use the python code or not and immediate check if
 4. If are using Python Code (OPTIONAL)
 	- [Python 3.5 ](https://www.python.org/downloads/release/python-350/)
 	- [Python Tools 2.2.6 for Visual Studio 2015](https://microsoft.github.io/PTVS/)
-	- Python .NET (explained **here**)
+	- Python .NET (explained [Here](https://github.com/useaible/RyskampLearningMachine/wiki/Running-the-Sample-Python-Apps))
 5. Recommended Machine Requirements
 	- CPU: Quad Core
 	- RAM: 8 GB
