@@ -1,4 +1,4 @@
-## Chapter 1: Download and Installation ##
+## Download and Installation ##
 
 1. [Checking Requirements](https://github.com/useaible/RyskampLearningMachine/wiki/Checking-Requirements)
 1. [Downloading the Source Code](https://github.com/useaible/RyskampLearningMachine/wiki/Downloading-the-Code)
