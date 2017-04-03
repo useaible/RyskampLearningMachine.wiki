@@ -16,6 +16,13 @@
 1. [Loading the Network](https://github.com/useaible/RyskampLearningMachine/wiki/2.4.-Loading-the-Network)
 1. [Additional Settings](https://github.com/useaible/RyskampLearningMachine/wiki/2.5.-Additional-Settings)
 
+## The RLM Training ##
+
+1. [The XOR App](https://github.com/useaible/RyskampLearningMachine/wiki/3.1.-The-XOR-App)
+2. [The Training Setup](https://github.com/useaible/RyskampLearningMachine/wiki/3.2.-The-Training-Setup)
+3. [Starting the Session](https://github.com/useaible/RyskampLearningMachine/wiki/3.3.-Starting-the-Session)
+4. [Processing your Data](https://github.com/useaible/RyskampLearningMachine/wiki/3.4.-Processing-the-Data)
+
 ## RLM API Documentation ##
 
 1. [RlmNetwork](https://github.com/useaible/RyskampLearningMachine/wiki/RlmNetwork-Class)
