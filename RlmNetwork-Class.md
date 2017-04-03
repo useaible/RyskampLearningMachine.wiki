@@ -130,4 +130,18 @@ Alternate Syntax:
 ## double MinLinearBracket ##
 - Minimum value set for the range of Linear Type Training
 
+## void TrainingDone ##
+- Notifies the RLM that the current training/prediction sessions are finished and you will no longer use the RLM Network instance. 
+
+- Also, it allows the DataPersistence events to work properly so this must be called at the very end.
+
+## void SetDataPersistenceProgressInterval ##
+- Changes the interval time that the DataPersistenceProgress event is triggered. Default time is 1000ms (1 second)
+
+**Syntax:**
+
+    network.SetDataPersistenceProgressInterval(int milliseconds);
+
+
+- milliseconds is the amount of time you set the progress interval that the event is triggered
 
