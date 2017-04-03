@@ -2,7 +2,7 @@
 
 For the Developer's Guide Sections and RLM API Documentation, please refer to our sidebar for easy navigation.
 
-<a href="http://example.com/" target="_blank">![](http://useaible.com/wp-content/uploads/2016/12/logo.png))</a>
+<a href="http://www.useaible.com" target="_blank">![](http://useaible.com/wp-content/uploads/2016/12/logo.png))</a>
 
 [What is useAIble?](http://useaible.com/what-is-useaible/)
 
