@@ -3,10 +3,18 @@
 1. [Checking Requirements](https://github.com/useaible/RyskampLearningMachine/wiki/1.1.-Checking-Requirements)
 1. [Downloading the Source Code](https://github.com/useaible/RyskampLearningMachine/wiki/1.2.-Downloading-the-Code)
 1. [First Opening the Solution](https://github.com/useaible/RyskampLearningMachine/wiki/1.3.-First-Opening-the-Solution)
-1. [Building the Solution](https://github.com/useaible/RyskampLearningMachine/wiki/Building-the-Solution)
-1. [First Running a Sample App](https://github.com/useaible/RyskampLearningMachine/wiki/First-Running-a-Sample-App)
-1. [Running the Python Sample Apps](https://github.com/useaible/RyskampLearningMachine/wiki/Running-the-Sample-Python-Apps)
-1. [Common Errors](https://github.com/useaible/RyskampLearningMachine/wiki/Common-Errors)
+1. [Building the Solution](https://github.com/useaible/RyskampLearningMachine/wiki/1.4.-Building-the-Solution)
+1. [First Running a Sample App](https://github.com/useaible/RyskampLearningMachine/wiki/1.5.-First-Running-a-Sample-App)
+1. [Running the Python Sample Apps](https://github.com/useaible/RyskampLearningMachine/wiki/1.6.-Running-the-Sample-Python-Apps)
+1. [Common Errors](https://github.com/useaible/RyskampLearningMachine/wiki/1.7.-Common-Errors)
+
+## The RLM Setup ##
+
+1. [Setting up References](https://github.com/useaible/RyskampLearningMachine/wiki/2.1.-Setting-Up-References)
+1. [Setup the Database](https://github.com/useaible/RyskampLearningMachine/wiki/2.2.-Setup-the-Database)
+1. [The Inputs and Outputs](https://github.com/useaible/RyskampLearningMachine/wiki/2.3.-Setting-Up-Inputs-and-Outputs)
+1. [Loading the Network](https://github.com/useaible/RyskampLearningMachine/wiki/2.4.-Loading-the-Network)
+1. [Additional Settings](https://github.com/useaible/RyskampLearningMachine/wiki/2.5.-Additional-Settings)
 
 ## RLM API Documentation ##
 
