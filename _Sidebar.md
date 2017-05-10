@@ -22,6 +22,7 @@
 2. [The Training Setup](https://github.com/useaible/RyskampLearningMachine/wiki/3.2.-The-Training-Setup)
 3. [Starting the Session](https://github.com/useaible/RyskampLearningMachine/wiki/3.3.-Starting-the-Session)
 4. [Processing your Data](https://github.com/useaible/RyskampLearningMachine/wiki/3.4.-Processing-the-Data)
+5. [Prediction](https://github.com/useaible/RyskampLearningMachine/wiki/3.5.-Prediction)
 
 ## RLM API Documentation ##
 
