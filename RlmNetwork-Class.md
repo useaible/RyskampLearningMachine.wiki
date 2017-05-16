@@ -115,6 +115,9 @@ Alternate Syntax:
 
 - Score the engine attained this cycle
 
+## void ResetRandomizationCounter ##
+- resets the randomization of the RLM back to the original start randomness after each training set.
+
 ## int NumSessions ##
 - The set number of sessions
 
