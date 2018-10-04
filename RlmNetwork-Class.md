@@ -7,19 +7,24 @@
 # Constructor #
 
 
-    RlmNetwork()
+    RlmNetwork(IRlmRneuronProcessor gpu = null)
 
 
-- default constructor
-- creates “RyskampNeuralNetworks” database
+- default constructor, creates “RyskampNeuralNetworks” database
+- accepts IRlmRneuronProcessor parameter
+    - the IRlmRneuronProcessor is an interface to be used for gpu classes.
+    - Built in on the code is the RlmAleaGpu
 
 <br>
 
-    RlmNetwork(string databaseName)
+    RlmNetwork(IRlmDbData rlmDbData, bool persistData = true, IRlmRneuronProcessor gpu = null)
 
-
-- string databaseName
-- sets your preferred database name
+- accepts IRlmDbData parameter and persistData Boolean to determine if data
+will be saved.
+- IRlmDbData is an interface used by your DB Provider. When making your own class for your BD Provider, you will need to inherit an implementation of the IRlmDbData, which is the BaseRlmDbData
+    - We already have a few built in Implementations for usual DB Providers like:
+        -   RlmDbDataPostgreSqlServer
+        -   RlmDbDataSqlServer
 
 ---
 # Methods and Properties #
